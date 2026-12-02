@@ -47,9 +47,9 @@ jobs:
       - run: pnpm check
       - run: pnpm pack --pack-destination .release
       - run: npm install --global npm@11
-      - name: Publish to npm (OIDC; optional token for first publication)
+      - name: Publish to npm (OIDC)
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ''
         shell: bash
         run: |
           set -euo pipefail
