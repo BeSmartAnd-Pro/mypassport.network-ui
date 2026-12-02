@@ -1,0 +1,45 @@
+{
+  "name": "@besmartandpro/mypassport.network-ui",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./sign-in.css": "./ui/sign-in.css",
+    "./mypassport-mark.png": "./ui/mypassport-mark.png",
+    "./labels.json": "./ui/labels.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "ui"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "prepack": "pnpm build",
+    "check": "pnpm test"
+  },
+  "dependencies": {},
+  "peerDependencies": {},
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeSmartAnd-Pro/mypassport.network-ui.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devDependencies": {
+    "typescript": "^5.9",
+    "@types/node": "^22",
+    "jsdom": "^31.0.1"
+  }
+}
